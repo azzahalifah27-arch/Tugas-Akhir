@@ -1,0 +1,105 @@
+[
+  {
+    "id": "ORD-001",
+    "pelanggan": "Pelanggan Gemes",
+    "barista": "Azura",
+    "metode": "QRIS",
+    "status_qris": "Pembayaran Terverifikasi",
+    "items": [
+      "☁️☕ Vanilla Cream Cold Brew (Less Ice, Less Sugar) x1",
+      "🥩🍋 Chicken Steak Lemon Butter (Medium Well, Mushroom Sauce) x1"
+    ],
+    "detail": "☁️☕ Vanilla Cream Cold Brew (Less Ice, Less Sugar) x1\n🥩🍋 Chicken Steak Lemon Butter (Medium Well, Mushroom Sauce) x1",
+    "qty_total": 2,
+    "total": 66000,
+    "bayar": 66000,
+    "kembali": 0,
+    "status": "Selesai",
+    "tanggal": "2026-11-30",
+    "jam": "14:15:23",
+    "waktu_selesai": "2026-11-30 14:15:30"
+  },
+  {
+    "id": "ORD-002",
+    "pelanggan": "Pelanggan",
+    "barista": "Azura",
+    "metode": "Cash",
+    "status_qris": "-",
+    "items": [
+      "🍮☕ Caramel Brulee Coffee (Less Ice, Less Sugar) x1",
+      "🧂🥐 Choco Sea Salt Bread (Suhu Ruang, Original) x1"
+    ],
+    "detail": "🍮☕ Caramel Brulee Coffee (Less Ice, Less Sugar) x1\n🧂🥐 Choco Sea Salt Bread (Suhu Ruang, Original) x1",
+    "qty_total": 2,
+    "total": 47000,
+    "bayar": 50000,
+    "kembali": 3000,
+    "status": "Selesai",
+    "tanggal": "2026-12-01",
+    "jam": "17:59:03",
+    "waktu_selesai": "2026-12-01 17:59:11"
+  },
+  {
+    "id": "ORD-003",
+    "pelanggan": "Pelanggan",
+    "barista": "Azura",
+    "metode": "Cash",
+    "status_qris": "-",
+    "items": [
+      "🍓🍧 Strawberry Frappe (Less Ice, Less Sugar) x1",
+      "🍪🍨 Cookies & Cream Frappe (Less Ice, Less Sugar) x1",
+      "🍗🍚 Nasi Goreng Ayam Crispy (Pedas Sedang, Porsi Normal) x1"
+    ],
+    "detail": "🍓🍧 Strawberry Frappe (Less Ice, Less Sugar) x1\n🍪🍨 Cookies & Cream Frappe (Less Ice, Less Sugar) x1\n🍗🍚 Nasi Goreng Ayam Crispy (Pedas Sedang, Porsi Normal) x1",
+    "qty_total": 3,
+    "total": 87000,
+    "bayar": 100000,
+    "kembali": 13000,
+    "status": "Selesai",
+    "tanggal": "2026-12-01",
+    "jam": "18:12:18",
+    "waktu_selesai": "2026-12-01 18:12:38"
+  },
+  {
+    "id": "ORD-004",
+    "pelanggan": "Pelanggan",
+    "barista": "Azura",
+    "metode": "Cash",
+    "status_qris": "-",
+    "items": [
+      "🍵🌸 Sakura Matcha Latte (Less Ice, Less Sugar) x1",
+      "🍪🍵 Matcha White Choco Cookies (Suhu Ruang, Original) x1",
+      "🍝🧀 Creamy Carbonara Pasta (Pedas Sedang, Porsi Normal) x1",
+      "☁️☕ Vanilla Cream Cold Brew (Less Ice, Less Sugar) x1"
+    ],
+    "detail": "🍵🌸 Sakura Matcha Latte (Less Ice, Less Sugar) x1\n🍪🍵 Matcha White Choco Cookies (Suhu Ruang, Original) x1\n🍝🧀 Creamy Carbonara Pasta (Pedas Sedang, Porsi Normal) x1\n☁️☕ Vanilla Cream Cold Brew (Less Ice, Less Sugar) x1",
+    "qty_total": 4,
+    "total": 102000,
+    "bayar": 105000,
+    "kembali": 3000,
+    "status": "Selesai",
+    "tanggal": "2026-12-01",
+    "jam": "19:40:18",
+    "waktu_selesai": "2026-12-01 20:08:37"
+  },
+  {
+    "id": "ORD-005",
+    "pelanggan": "Pelanggan",
+    "barista": "Azura",
+    "metode": "QRIS",
+    "status_qris": "Pembayaran Terverifikasi",
+    "items": [
+      "🍑✨ Peach Earl Grey Tea (Less Ice, Less Sugar) x1",
+      "🍓🍧 Strawberry Frappe (Less Ice, Less Sugar) x1"
+    ],
+    "detail": "🍑✨ Peach Earl Grey Tea (Less Ice, Less Sugar) x1\n🍓🍧 Strawberry Frappe (Less Ice, Less Sugar) x1",
+    "qty_total": 2,
+    "total": 50000,
+    "bayar": 50000,
+    "kembali": 0,
+    "status": "Selesai",
+    "tanggal": "2026-12-01",
+    "jam": "20:08:25",
+    "waktu_selesai": "2026-12-01 20:08:38"
+  }
+]

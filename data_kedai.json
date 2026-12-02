@@ -1,0 +1,145 @@
+{
+  "menu": [
+    {
+      "nama": "Strawberry Cloud Latte",
+      "ikon": "🍓",
+      "kategori": "Coffee",
+      "harga": 26000
+    },
+    {
+      "nama": "Honey Oat Latte",
+      "ikon": "🍯",
+      "kategori": "Coffee",
+      "harga": 25000
+    },
+    {
+      "nama": "Caramel Brulee Coffee",
+      "ikon": "🍮",
+      "kategori": "Coffee",
+      "harga": 27000
+    },
+    {
+      "nama": "Mocha Velvet",
+      "ikon": "🍫",
+      "kategori": "Coffee",
+      "harga": 25000
+    },
+    {
+      "nama": "Vanilla Cream Cold Brew",
+      "ikon": "☁️",
+      "kategori": "Coffee",
+      "harga": 24000
+    },
+    {
+      "nama": "Kopi Susu Senja",
+      "ikon": "☕",
+      "kategori": "Coffee",
+      "harga": 20000
+    },
+    {
+      "nama": "Sakura Matcha Latte",
+      "ikon": "🍵",
+      "kategori": "Non-Coffee",
+      "harga": 26000
+    },
+    {
+      "nama": "Peach Earl Grey Tea",
+      "ikon": "🍑",
+      "kategori": "Non-Coffee",
+      "harga": 22000
+    },
+    {
+      "nama": "Chamomile Honey Tea",
+      "ikon": "🌼",
+      "kategori": "Non-Coffee",
+      "harga": 21000
+    },
+    {
+      "nama": "Strawberry Frappe",
+      "ikon": "🍧",
+      "kategori": "Non-Coffee",
+      "harga": 28000
+    },
+    {
+      "nama": "Cookies & Cream Frappe",
+      "ikon": "🍨",
+      "kategori": "Non-Coffee",
+      "harga": 29000
+    },
+    {
+      "nama": "Choco Marshmallow Milk",
+      "ikon": "🧸",
+      "kategori": "Non-Coffee",
+      "harga": 25000
+    },
+    {
+      "nama": "Strawberry Shortcake Slice",
+      "ikon": "🍰",
+      "kategori": "Cake & Bakery",
+      "harga": 29000
+    },
+    {
+      "nama": "Basque Cheesecake Slice",
+      "ikon": "🧀",
+      "kategori": "Cake & Bakery",
+      "harga": 31000
+    },
+    {
+      "nama": "Red Velvet Cake Slice",
+      "ikon": "🍒",
+      "kategori": "Cake & Bakery",
+      "harga": 28000
+    },
+    {
+      "nama": "Butter Salt Bread",
+      "ikon": "🥐",
+      "kategori": "Cake & Bakery",
+      "harga": 18000
+    },
+    {
+      "nama": "Soft Choco Chunk Cookies",
+      "ikon": "🍪",
+      "kategori": "Cake & Bakery",
+      "harga": 17000
+    },
+    {
+      "nama": "Nasi Goreng Kampung",
+      "ikon": "🍳",
+      "kategori": "Food",
+      "harga": 28000
+    },
+    {
+      "nama": "Nasi Goreng Ayam Crispy",
+      "ikon": "🍗",
+      "kategori": "Food",
+      "harga": 30000
+    },
+    {
+      "nama": "Sirloin Steak Mushroom",
+      "ikon": "🥩",
+      "kategori": "Food",
+      "harga": 58000
+    },
+    {
+      "nama": "Chicken Steak Lemon Butter",
+      "ikon": "🍋",
+      "kategori": "Food",
+      "harga": 42000
+    },
+    {
+      "nama": "Creamy Carbonara Pasta",
+      "ikon": "🍝",
+      "kategori": "Food",
+      "harga": 34000
+    },
+    {
+      "nama": "Truffle Cheese Fries",
+      "ikon": "🍟",
+      "kategori": "Food",
+      "harga": 22000
+    }
+  ],
+  "antrean": [],
+  "riwayat": [],
+  "no_urut": 0
+}
